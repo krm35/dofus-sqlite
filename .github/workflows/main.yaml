@@ -123,10 +123,6 @@ jobs:
           DATABASE_URL: ./dofus.sqlite
           JSON_FOLDER: json/
 
-      - name: Run Il2CppDumper
-        run: .\Il2CppDumper\Il2CppDumper.exe .\parser\temp\GameAssembly.dll .\parser\temp\Dofus_Data\il2cpp_data\Metadata\global-metadata.dat
-        shell: pwsh
-
       - name: Create Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
